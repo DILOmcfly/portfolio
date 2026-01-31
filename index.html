@@ -24,6 +24,7 @@
             </button>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#stats" class="nav-link">Stats</a></li>
                 <li><a href="#services" class="nav-link">Services</a></li>
                 <li><a href="#projects" class="nav-link">Projects</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
@@ -121,8 +122,57 @@
         </div>
     </section>
 
+    <!-- Stats Section -->
+    <section class="section section-alt" id="stats">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">// by the numbers</span>
+                <h2 class="section-title">Building <span class="text-gradient">Momentum</span></h2>
+            </div>
+            <div class="stats-counter-grid">
+                <div class="counter-card fade-in">
+                    <div class="counter-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+                        </svg>
+                    </div>
+                    <span class="counter-number" data-target="6">0</span>
+                    <span class="counter-label">GitHub Repos</span>
+                </div>
+                <div class="counter-card fade-in">
+                    <div class="counter-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <span class="counter-number" data-target="6">0</span>
+                    <span class="counter-label">N8N Workflows</span>
+                </div>
+                <div class="counter-card fade-in">
+                    <div class="counter-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polygon points="23 7 16 12 23 17 23 7"/>
+                            <rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+                        </svg>
+                    </div>
+                    <span class="counter-number" data-target="5">0</span>
+                    <span class="counter-label">YouTube Scripts Ready</span>
+                </div>
+                <div class="counter-card fade-in">
+                    <div class="counter-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <span class="counter-number" data-target="1">0</span>
+                    <span class="counter-label">Published Skill</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Services Section -->
-    <section class="section section-alt" id="services">
+    <section class="section" id="services">
         <div class="container">
             <div class="section-header fade-in">
                 <span class="section-tag">// what I do</span>
@@ -214,11 +264,78 @@
             </div>
             <div class="projects-grid">
 
+                <!-- NEW — Hospitality Revenue Analysis -->
+                <article class="project-card project-new fade-in">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>
+                            </svg>
+                        </div>
+                        <div class="project-header-right">
+                            <span class="project-badge project-badge-new">New</span>
+                            <div class="project-links">
+                                <a href="https://github.com/DILOmcfly/hospitality-revenue-analysis" target="_blank" rel="noopener" aria-label="GitHub repo">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Hospitality Revenue Analysis</h3>
+                    <p class="project-desc">
+                        Data science project analyzing hotel booking patterns and revenue optimization.
+                        Pandas, matplotlib, seaborn — real-world insights from the hospitality industry 
+                        where I spent years on the ground.
+                    </p>
+                    <ul class="project-tags">
+                        <li>Python</li>
+                        <li>Pandas</li>
+                        <li>Data Science</li>
+                        <li>Visualization</li>
+                    </ul>
+                </article>
+
+                <!-- NEW — Web Design Templates -->
+                <article class="project-card project-new fade-in">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                                <path d="M8 21h8M12 17v4"/>
+                            </svg>
+                        </div>
+                        <div class="project-header-right">
+                            <span class="project-badge project-badge-new">New</span>
+                            <div class="project-links">
+                                <a href="https://github.com/DILOmcfly/web-design-templates" target="_blank" rel="noopener" aria-label="GitHub repo">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Web Design Templates</h3>
+                    <p class="project-desc">
+                        Premium web templates — Frost (glassmorphism dark UI) and Alpine (mountain-inspired landing page).
+                        Modern HTML/CSS/JS, fully responsive, designed for creatives and startups.
+                    </p>
+                    <ul class="project-tags">
+                        <li>HTML/CSS</li>
+                        <li>JavaScript</li>
+                        <li>Glassmorphism</li>
+                        <li>Responsive</li>
+                    </ul>
+                </article>
+
+                <!-- n8n Automation Templates -->
                 <article class="project-card fade-in">
                     <div class="project-header">
                         <div class="project-icon">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+                                <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
                             </svg>
                         </div>
                         <div class="project-links">
@@ -242,11 +359,12 @@
                     </ul>
                 </article>
 
+                <!-- OpenClaw Skills -->
                 <article class="project-card fade-in">
                     <div class="project-header">
                         <div class="project-icon">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
                             </svg>
                         </div>
                         <div class="project-links">
@@ -270,6 +388,7 @@
                     </ul>
                 </article>
 
+                <!-- ClawHub Skills -->
                 <article class="project-card fade-in">
                     <div class="project-header">
                         <div class="project-icon">
@@ -298,6 +417,7 @@
                     </ul>
                 </article>
 
+                <!-- Aura Hub Dashboard — Featured -->
                 <article class="project-card project-featured fade-in">
                     <div class="project-header">
                         <div class="project-icon">
@@ -470,6 +590,32 @@
                 }
             });
         });
+
+        // Counter animation for Stats section
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counters = entry.target.querySelectorAll('.counter-number');
+                    counters.forEach(counter => {
+                        const target = +counter.getAttribute('data-target');
+                        const duration = 1600;
+                        const start = performance.now();
+                        const easeOutCubic = t => 1 - Math.pow(1 - t, 3);
+                        const animate = (now) => {
+                            const elapsed = now - start;
+                            const progress = Math.min(elapsed / duration, 1);
+                            counter.textContent = Math.round(easeOutCubic(progress) * target);
+                            if (progress < 1) requestAnimationFrame(animate);
+                        };
+                        requestAnimationFrame(animate);
+                    });
+                    counterObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.3 });
+
+        const statsGrid = document.querySelector('.stats-counter-grid');
+        if (statsGrid) counterObserver.observe(statsGrid);
     </script>
 </body>
 </html>
